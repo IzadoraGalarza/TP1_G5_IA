@@ -7,7 +7,7 @@ Trabalho em competição de Inteligência Artificial da professora Cristiane Ner
 | Material | Conteúdo |
 |---|---|
 | [Notebook final](entrega/Trabalho_Final_Grupo_5.ipynb) | Código completo, saídas executadas, associação dos 49 atributos com a classe, comparação experimental, métricas por classe, explicabilidade e geração da submissão |
-| [Relatório final](entrega/Relatorio_Final_Grupo_5.pdf) | Quatro páginas com decisões metodológicas, comparação das dez configurações, resultados e declaração do uso de IA |
+| [Relatório final](entrega/Relatorio_Final_Grupo_5.pdf) | Cinco páginas com decisões metodológicas, comparação das dez configurações, resultados e declaração do uso de IA |
 | [Previsões para o Canvas](entrega/submissao_5.csv) | Uma previsão para cada uma das 24.333 conexões, na ordem do modelo oficial |
 | [Apresentação](entrega/Apresentacao_Grupo_5.pptx) | Seis slides para a exposição dos resultados em sala |
 
