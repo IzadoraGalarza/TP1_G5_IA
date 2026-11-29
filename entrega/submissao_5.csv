@@ -33,7 +33,7 @@ id,class_prevista
 79,normal
 81,normal
 82,anomaly
-83,normal
+83,anomaly
 86,normal
 91,normal
 94,normal
@@ -476,7 +476,7 @@ id,class_prevista
 1609,normal
 1613,normal
 1619,normal
-1621,normal
+1621,anomaly
 1624,normal
 1627,normal
 1629,normal
@@ -484,7 +484,7 @@ id,class_prevista
 1639,normal
 1641,normal
 1645,normal
-1646,normal
+1646,anomaly
 1649,normal
 1650,normal
 1655,normal
@@ -1305,7 +1305,7 @@ id,class_prevista
 4244,normal
 4247,normal
 4248,normal
-4250,normal
+4250,anomaly
 4251,normal
 4253,normal
 4256,normal
@@ -1500,7 +1500,7 @@ id,class_prevista
 4915,normal
 4921,normal
 4931,normal
-4936,normal
+4936,anomaly
 4937,normal
 4938,normal
 4939,normal
@@ -2387,7 +2387,7 @@ id,class_prevista
 7902,normal
 7905,normal
 7907,normal
-7908,anomaly
+7908,normal
 7910,normal
 7914,anomaly
 7925,normal
@@ -2448,7 +2448,7 @@ id,class_prevista
 8124,normal
 8127,normal
 8129,normal
-8145,normal
+8145,anomaly
 8147,normal
 8148,normal
 8153,normal
@@ -2871,7 +2871,7 @@ id,class_prevista
 9666,normal
 9670,normal
 9671,normal
-9677,anomaly
+9677,normal
 9679,anomaly
 9681,normal
 9685,normal
@@ -3122,7 +3122,7 @@ id,class_prevista
 10441,normal
 10442,normal
 10445,normal
-10448,normal
+10448,anomaly
 10449,normal
 10455,normal
 10456,normal
@@ -3213,7 +3213,7 @@ id,class_prevista
 10732,normal
 10733,normal
 10736,normal
-10737,anomaly
+10737,normal
 10740,normal
 10748,normal
 10749,normal
@@ -3437,7 +3437,7 @@ id,class_prevista
 11411,normal
 11416,normal
 11417,normal
-11419,anomaly
+11419,normal
 11421,normal
 11423,normal
 11425,normal
@@ -4003,7 +4003,7 @@ id,class_prevista
 13247,normal
 13251,normal
 13252,normal
-13259,normal
+13259,anomaly
 13263,normal
 13266,normal
 13267,normal
@@ -5122,7 +5122,7 @@ id,class_prevista
 16830,normal
 16834,normal
 16835,normal
-16845,anomaly
+16845,normal
 16847,normal
 16848,normal
 16849,normal
@@ -5245,7 +5245,7 @@ id,class_prevista
 17215,normal
 17217,normal
 17226,normal
-17227,anomaly
+17227,normal
 17235,normal
 17237,normal
 17248,anomaly
@@ -6419,7 +6419,7 @@ id,class_prevista
 21055,normal
 21057,normal
 21059,normal
-21061,anomaly
+21061,normal
 21064,normal
 21069,normal
 21072,normal
@@ -7551,7 +7551,7 @@ id,class_prevista
 24721,normal
 24724,normal
 24725,normal
-24727,normal
+24727,anomaly
 24728,normal
 24730,normal
 24732,normal
@@ -9166,7 +9166,7 @@ id,class_prevista
 30020,normal
 30022,normal
 30023,normal
-30026,normal
+30026,anomaly
 30031,normal
 30041,normal
 30043,normal
@@ -9180,7 +9180,7 @@ id,class_prevista
 30058,normal
 30059,normal
 30061,normal
-30064,normal
+30064,anomaly
 30068,normal
 30070,normal
 30075,normal
@@ -9505,7 +9505,7 @@ id,class_prevista
 31242,normal
 31243,normal
 31247,normal
-31255,normal
+31255,anomaly
 31259,normal
 31261,normal
 31273,normal
@@ -9603,7 +9603,7 @@ id,class_prevista
 31593,normal
 31595,normal
 31597,normal
-31601,normal
+31601,anomaly
 31605,normal
 31609,normal
 31612,normal
@@ -10949,7 +10949,7 @@ id,class_prevista
 36140,normal
 36142,anomaly
 36147,normal
-36148,normal
+36148,anomaly
 36149,normal
 36150,normal
 36153,normal
@@ -11042,7 +11042,7 @@ id,class_prevista
 36441,normal
 36443,normal
 36445,normal
-36446,anomaly
+36446,normal
 36451,normal
 36452,normal
 36454,normal
@@ -11297,7 +11297,7 @@ id,class_prevista
 37340,normal
 37342,normal
 37345,normal
-37347,anomaly
+37347,normal
 37348,normal
 37349,normal
 37353,normal
@@ -11327,7 +11327,7 @@ id,class_prevista
 37420,normal
 37422,normal
 37423,normal
-37425,anomaly
+37425,normal
 37432,normal
 37433,normal
 37441,normal
@@ -11539,7 +11539,7 @@ id,class_prevista
 38154,normal
 38156,normal
 38160,normal
-38167,normal
+38167,anomaly
 38170,normal
 38172,normal
 38178,normal
@@ -11548,7 +11548,7 @@ id,class_prevista
 38182,normal
 38184,normal
 38191,normal
-38193,anomaly
+38193,normal
 38197,normal
 38198,normal
 38202,normal
@@ -11619,7 +11619,7 @@ id,class_prevista
 38427,normal
 38431,normal
 38433,normal
-38434,normal
+38434,anomaly
 38438,normal
 38440,anomaly
 38443,normal
@@ -12086,7 +12086,7 @@ id,class_prevista
 40086,normal
 40088,normal
 40090,normal
-40096,normal
+40096,anomaly
 40102,normal
 40104,anomaly
 40111,normal
@@ -12209,7 +12209,7 @@ id,class_prevista
 40508,normal
 40516,normal
 40517,normal
-40518,normal
+40518,anomaly
 40523,normal
 40526,normal
 40529,normal
@@ -12478,7 +12478,7 @@ id,class_prevista
 41434,normal
 41435,normal
 41439,normal
-41443,normal
+41443,anomaly
 41444,anomaly
 41447,normal
 41457,normal
@@ -12861,7 +12861,7 @@ id,class_prevista
 42782,normal
 42786,normal
 42789,normal
-42793,normal
+42793,anomaly
 42802,normal
 42815,normal
 42816,normal
@@ -13408,7 +13408,7 @@ id,class_prevista
 44687,normal
 44691,normal
 44696,normal
-44698,anomaly
+44698,normal
 44700,normal
 44707,normal
 44709,normal
@@ -13775,7 +13775,7 @@ id,class_prevista
 45868,normal
 45876,normal
 45880,normal
-45882,normal
+45882,anomaly
 45884,normal
 45885,normal
 45892,normal
@@ -13845,7 +13845,7 @@ id,class_prevista
 46159,normal
 46160,normal
 46162,normal
-46166,anomaly
+46166,normal
 46168,normal
 46171,normal
 46172,normal
@@ -13878,7 +13878,7 @@ id,class_prevista
 46273,normal
 46284,normal
 46287,normal
-46300,anomaly
+46300,normal
 46303,normal
 46310,normal
 46315,anomaly
@@ -14107,7 +14107,7 @@ id,class_prevista
 47004,normal
 47005,normal
 47009,normal
-47015,normal
+47015,anomaly
 47018,normal
 47023,normal
 47024,normal
@@ -14514,7 +14514,7 @@ id,class_prevista
 48380,normal
 48382,normal
 48383,normal
-48384,normal
+48384,anomaly
 48388,normal
 48392,normal
 48396,normal
@@ -14809,7 +14809,7 @@ id,class_prevista
 49329,normal
 49334,normal
 49336,normal
-49348,normal
+49348,anomaly
 49349,normal
 49352,normal
 49354,normal
@@ -14871,7 +14871,7 @@ id,class_prevista
 49516,normal
 49517,normal
 49519,normal
-49523,normal
+49523,anomaly
 49525,normal
 49526,normal
 49531,normal
@@ -15308,7 +15308,7 @@ id,class_prevista
 50995,normal
 51001,normal
 51004,normal
-51014,normal
+51014,anomaly
 51020,normal
 51024,normal
 51025,anomaly
@@ -15994,7 +15994,7 @@ id,class_prevista
 53192,normal
 53194,normal
 53198,normal
-53204,anomaly
+53204,normal
 53209,normal
 53213,normal
 53215,normal
@@ -16168,7 +16168,7 @@ id,class_prevista
 53787,normal
 53788,normal
 53791,normal
-53794,normal
+53794,anomaly
 53796,normal
 53800,normal
 53801,normal
@@ -17216,7 +17216,7 @@ id,class_prevista
 57496,normal
 57502,normal
 57503,normal
-57507,normal
+57507,anomaly
 57509,normal
 57510,normal
 57512,normal
@@ -17504,7 +17504,7 @@ id,class_prevista
 58451,normal
 58457,normal
 58466,normal
-58471,normal
+58471,anomaly
 58475,normal
 58477,normal
 58478,normal
@@ -17932,7 +17932,7 @@ id,class_prevista
 59873,normal
 59874,normal
 59878,normal
-59882,normal
+59882,anomaly
 59883,normal
 59886,normal
 59887,normal
@@ -18033,7 +18033,7 @@ id,class_prevista
 60162,anomaly
 60164,normal
 60168,anomaly
-60176,normal
+60176,anomaly
 60179,normal
 60182,normal
 60184,normal
@@ -18828,7 +18828,7 @@ id,class_prevista
 62660,normal
 62663,normal
 62670,normal
-62671,normal
+62671,anomaly
 62672,normal
 62676,normal
 62684,normal
@@ -18890,7 +18890,7 @@ id,class_prevista
 62845,normal
 62862,normal
 62864,anomaly
-62867,anomaly
+62867,normal
 62868,normal
 62869,normal
 62870,normal
@@ -19771,7 +19771,7 @@ id,class_prevista
 65845,normal
 65847,normal
 65850,anomaly
-65854,normal
+65854,anomaly
 65855,normal
 65856,normal
 65859,normal
@@ -21152,7 +21152,7 @@ id,class_prevista
 70365,normal
 70373,normal
 70375,normal
-70385,normal
+70385,anomaly
 70390,normal
 70395,normal
 70402,normal
@@ -21518,7 +21518,7 @@ id,class_prevista
 71653,normal
 71660,normal
 71663,normal
-71667,normal
+71667,anomaly
 71672,normal
 71675,normal
 71684,normal
@@ -22348,7 +22348,7 @@ id,class_prevista
 74362,normal
 74363,normal
 74372,normal
-74374,normal
+74374,anomaly
 74376,normal
 74377,normal
 74380,normal
@@ -22419,7 +22419,7 @@ id,class_prevista
 74626,normal
 74628,normal
 74629,normal
-74632,normal
+74632,anomaly
 74633,normal
 74642,normal
 74645,normal
@@ -22685,7 +22685,7 @@ id,class_prevista
 75563,normal
 75565,normal
 75569,normal
-75571,anomaly
+75571,normal
 75578,normal
 75580,normal
 75582,normal
@@ -22765,7 +22765,7 @@ id,class_prevista
 75827,normal
 75828,normal
 75838,normal
-75839,normal
+75839,anomaly
 75842,normal
 75844,normal
 75846,normal
@@ -22941,7 +22941,7 @@ id,class_prevista
 76377,normal
 76379,normal
 76380,normal
-76381,anomaly
+76381,normal
 76393,normal
 76396,normal
 76397,normal
@@ -23268,7 +23268,7 @@ id,class_prevista
 77505,normal
 77509,normal
 77510,normal
-77513,normal
+77513,anomaly
 77514,normal
 77519,normal
 77521,normal

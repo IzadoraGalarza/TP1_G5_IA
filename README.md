@@ -6,55 +6,56 @@ Trabalho em competição de Inteligência Artificial da professora Cristiane Ner
 
 | Material | Conteúdo |
 |---|---|
-| [Notebook final](entrega/Trabalho_Final_Grupo_5.ipynb) | Código completo, saídas executadas, associação dos 49 atributos com a classe, comparação experimental, métricas por classe, explicabilidade e geração da submissão |
-| [Relatório final](entrega/Relatorio_Final_Grupo_5.pdf) | Cinco páginas com decisões metodológicas, comparação das dez configurações, resultados e declaração do uso de IA |
+| [Notebook final](entrega/Trabalho_Final_Grupo_5.ipynb) · [abrir no Colab](https://colab.research.google.com/github/IzadoraGalarza/TP1_G5_IA/blob/etapa-4-entrega-final/entrega/Trabalho_Final_Grupo_5.ipynb) | Código completo e executado: diagnóstico, triagem de vazamento de cada atributo, 7 estratégias de limpeza, codificação, normalização, balanceamento, PCA, 5 algoritmos × 4 estratégias, ajuste do modelo e do limiar, explicabilidade e geração da submissão (62 combinações na tabela comparativa) |
+| [Relatório final](entrega/Relatorio_Final_Grupo_5.pdf) | Cinco páginas no formato da PUC Minas, com as justificativas, as tabelas comparativas e a declaração do uso de IA |
 | [Previsões para o Canvas](entrega/submissao_5.csv) | Uma previsão para cada uma das 24.333 conexões, na ordem do modelo oficial |
+| [Planilha de resultados](entrega/Resultados_Grupo_5.xlsx) | Excel com a submissão, a tabela comparativa completa e o F1-macro por algoritmo e estratégia |
 | [Apresentação](entrega/Apresentacao_Grupo_5.pptx) | Seis slides para a exposição dos resultados em sala |
+| [Saídas](output/etapa_4/) | Tabela comparativa completa, gráficos, importâncias e `configuracao_final.json` |
 
-O [enunciado da competição](docs/Enunciado_Trabalho_Competicao_IA_23-10-26.pdf) especifica os três arquivos de entrega e a apresentação dos resultados.
+**Modelo final:** limpeza F (sem os três campos pós-evento, sem redundâncias, sem duplicatas e sem os 1.702 pares
+com rótulos trocados no treino) → imputação mediana/moda → One-Hot com níveis raros agrupados → StandardScaler →
+Random Forest com 500 árvores e `max_features=0.3` → limiar de decisão 0,35 escolhido por validação cruzada.
 
-A floresta aleatória com SMOTENC alcançou **F1-macro de 0,8755 ± 0,0050** (média e desvio-padrão entre três dobras). Na classe anomalia, a precisão média foi 0,7535 e o recall médio foi 0,7786. A configuração final previu 23.158 conexões normais e 1.175 anomalias no teste oficial.
+**Desempenho estimado (validação cruzada agrupada, 3 dobras):** F1-macro **0,9810 ± 0,0066**
+em conexões únicas e sem conflito, como as do teste (limiar escolhido de forma aninhada). Na classe `anomaly`,
+precisão 0,970 e recall 0,957. Avaliando também duplicatas e pares
+conflitantes, o mesmo modelo obtém 0,8798. A submissão classifica 1.196 das 24.333 conexões
+como `anomaly`.
 
 ## Reprodução a partir da raiz do repositório
 
-Use Python 3.11. O notebook contém todo o código e usa os três CSVs oficiais de `data/`. Também funciona em uma pasta separada contendo apenas o notebook e os três CSVs. Os primeiros ajustes são feitos exclusivamente com `treino.csv`. No JupyterLab, abra o notebook final e execute todas as células em ordem. Pela linha de comando, use:
+Use Python 3.11. O notebook usa os três CSVs oficiais de `data/` e, no Colab, clona este repositório
+automaticamente. Pela linha de comando (≈ 25 min em 8 núcleos):
 
 ```bash
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=3600 entrega/Trabalho_Final_Grupo_5.ipynb
+python -m unittest discover -s tests -v
 ```
 
-O comando grava as saídas no notebook e regenera `entrega/submissao_5.csv`. As verificações da última célula comparam a submissão ao modelo fornecido e exibem seu SHA-256. A [lista de dependências](requirements.txt) fixa as versões usadas no cálculo.
-
-Duas execuções independentes, uma delas em ambiente recém-instalado com o notebook e os três CSVs, geraram arquivos idênticos byte a byte. SHA-256 da submissão conferida:
+A execução regenera `entrega/submissao_5.csv` byte a byte. SHA-256 da submissão entregue:
 
 ```text
-1d74f987d9b875b76ab5c3d5d6dfbd641804611e0ebd2777210ad1ba3e5f0bcf
+c601e1bd162bb584673e7b07c5914761f373be2d3dc468fee79452fb5a2b6e43
 ```
 
-Para conferir o contrato de IDs e classes, a correspondência do CSV com a saída salva do notebook e os testes da rede neural, execute `python -m unittest discover -s tests -v`.
+## Revisão da entrega (28/11)
 
-## Revisão para a entrega
+A primeira versão desta entrega (commit `d91a6a2`) usava Random Forest de 100 árvores com SMOTENC e
+avaliava todas as linhas de validação, inclusive duplicatas e os pares com rótulos trocados (F1-macro 0,8755).
+A revisão manteve as decisões contra vazamento e mudou três pontos:
 
-### O que faltava e como foi resolvido
-
-| Pendência encontrada | Evidência na entrega |
+| Problema | Correção |
 |---|---|
-| Um ponto de entrada reproduzível sem o Colab compartilhado | Notebook autocontido na pasta de entrega |
-| Seleção conjunta dos classificadores | Dez configurações de árvore, floresta, regressão logística e MLP nas mesmas três dobras |
-| Explicação do modelo escolhido | Importância por permutação nas validações, matriz de confusão e métricas de cada classe |
-| Previsões oficiais, relatório curto e material de apresentação | Quatro arquivos na pasta de entrega |
+| A validação incluía 1.702 pares que nenhum modelo acerta (piso de erros), o que encobria as diferenças entre candidatos | A seleção é feita em conexões únicas e sem conflito, como as do teste; o protocolo com todas as linhas continua reportado (Seção 9.1) |
+| Nenhum ajuste de hiperparâmetros nem do limiar de decisão | Grade de `max_features`, peso de classe e SMOTENC com 500 árvores, e limiar escolhido por validação aninhada |
+| Tabela comparativa com uma estratégia por algoritmo | 5 algoritmos × 4 estratégias, 7 estratégias de limpeza e comparações isoladas de codificação, normalização, balanceamento e PCA |
 
-### O que precisava melhorar
-
-| Problema observado | Correção e verificação |
-|---|---|
-| As etapas anteriores excluíam linhas conflitantes antes de avaliar o modelo | A limpeza de linhas consulta apenas o ajuste de cada dobra. Todas as 69.833 linhas recebem previsão de validação |
-| Dobras históricas com embaralhamento e protocolos diferentes | Na comparação final, as dobras agrupam assinaturas idênticas, usam `shuffle=False` e são compartilhadas por toda a grade |
-| O relatório anterior apontava risco de informação posterior ao evento | A auditoria do treino registra associação por atributo. Três sinais operacionais ficam fora de todos os candidatos |
-| Links provisórios e caminhos dependentes da pasta de execução | Entrada única com links locais e execução documentada em ambiente limpo |
+Nas mesmas dobras, o modelo novo supera o anterior nos dois protocolos: 0,880 × 0,876 em todas as linhas e
+0,978 × 0,973 em conexões únicas (`src/comparacao_entrega_anterior.py`).
 
 ## Proveniência das branches e das etapas
 

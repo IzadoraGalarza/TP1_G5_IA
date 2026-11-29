@@ -1,0 +1,36 @@
+{
+  "limpeza": "F_E_mais_suspeitas",
+  "colunas_removidas": [
+    "src_bytes_kb",
+    "dst_bytes_kb",
+    "total_bytes",
+    "same_srv_pct",
+    "protocolo_cod",
+    "num_outbound_cmds",
+    "is_host_login",
+    "tipo_alerta_soc",
+    "score_ids_legado",
+    "tempo_resposta_analista_min"
+  ],
+  "codificacao": "onehot_rare",
+  "normalizacao": "standard",
+  "balanceamento": "nenhum",
+  "reducao": "nenhuma",
+  "modelo": "RandomForestClassifier",
+  "hiperparametros": {
+    "n_estimators": 500,
+    "max_features": 0.3,
+    "class_weight": null
+  },
+  "limiar": 0.35,
+  "f1_macro_oof": 0.9811,
+  "f1_macro_aninhado": 0.981,
+  "n_treino": 55063,
+  "arquivo": "entrega/submissao_5.csv",
+  "sha256": "c601e1bd162bb584673e7b07c5914761f373be2d3dc468fee79452fb5a2b6e43",
+  "versoes": {
+    "sklearn": "1.5.2",
+    "imblearn": "0.12.4",
+    "pandas": "2.3.3"
+  }
+}
